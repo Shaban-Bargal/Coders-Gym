@@ -1,8 +1,8 @@
 # Coders Gym
 
-An animated landing page for a gym, built to practise motion and layout in React.
+Live demo: https://shaban-bargal.github.io/Coders-Gym/ (served from the `gh-pages` branch)
 
-Live: https://shaban-bargal.github.io/Coders-Gym/ (served from the `gh-pages` branch)
+An animated landing page for a gym, built to practise motion and layout in React.
 
 ## Stack
 
